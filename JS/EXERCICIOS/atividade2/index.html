@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,24 +7,36 @@
 </head>
 <body>
     <header>
-        <H1>Relogio</H1>
+        <h1>Relogio</h1>
     </header>
     <section>
         <div>
-            <p>Image</p>
-            <img src="imagens/Manhã.png" alt="">
-            <img src="imagens/Tarde.png" alt="">
-            <img src="imagens/Noite.png" alt="">
+            <img src="" alt="" id="image">
         </div>
         <div>
-            <p>Relogio</p>
+            <p id="hora" >Hora do dia</p>
         </div>
     </section>
     <footer>
 
     </footer>
     <script>
-        
+        var agora = new Date()
+        var hora = agora.getHours() 
+        var image = document.getElementById('image')
+        var txthora = document.getElementById('hora')
+
+        txthora.innerHTML = 'agora são: ' + hora + ' horas'
+
+        if(hora < 12){
+            image.src = 'imagens/Manhã.png'
+        }
+        else if(hora < 18){
+            image.src = 'imagens/Tarde.png'
+        }
+        else{ 
+            image.src = 'imagens/Noite.png'
+        }
     </script>
 </body>
 </html>
