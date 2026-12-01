@@ -559,6 +559,11 @@ function comerpizza() {
 }                 
 
 Repetições:
+
+while(){
+
+}
+
  Primeiro testa depois executa o bloco
                              |
                              v
@@ -581,6 +586,11 @@ Repetições:
                              v
  
 ------------------------------------------------------------
+
+do{
+
+}while()
+
  Primeiro executa o bloco depois testa
                              |
                              v
@@ -606,3 +616,38 @@ do{
 
 }while (condição)
 
+---------------------------------------------------------------------------------------------------
+
+Aula 14: {Repetições em JS} - parte 2
+
+Estrutura de repetição com variavel de controle
+
+Repetições (for):
+ 
+                            (*)
+                             |
+                             v
+                       +-----------+
+              +------>/     for     \---------+
+              |       \             /         |
+              |        +-----------+          |
+              |              |                |
+              |              v                |
+              |      +---------------+        |
+              |      |     bloco     |        |
+              |      +---------------+        |
+              |              |                |
+              +--------------+                |
+                                              |
+                             +----------------+
+                             |
+                             v
+                            (o)
+
+for(inicio ; teste ; incr){
+
+}         
+----------------------------------
+for( var c=1 ; c<=10 ; c++ ){
+
+}                 
