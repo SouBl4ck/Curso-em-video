@@ -485,3 +485,76 @@ Condição Multipla:
 │
 └──}
 
+---------------------------------------------------------------------------------------------------
+
+Aula 13: {Repetições em JS} - parte 1
+
+Função comerPizza()
+
+    function comerPizza() {
+        comerFatia()
+        comerFatia()
+        comerFatia()
+        comerFatia()
+        comerFatia()
+        comerFatia()
+        comerFatia()
+        comerFatia()
+    }
+
+    Repetições:
+ 
+                            (*)
+                             |
+                             v
+                            / \
+                           /   \
+              +-------->  <cond.>
+              |            \   /
+              |             \ /
+              |              |
+              |            true
+              |              |
+              |              v
+              |      +---------------+
+              |      |     bloco     |
+              |      +---------------+
+              |              |
+              +--------------+
+ 
+                            (o)
+
+
+Repetições:
+ 
+                            (*)
+                             |
+                             v
+                            / \
+                           /   \
+              +-------->  <cond.> --- false ----+
+              |            \   /                |
+              |             \ /                 |
+              |              |                  |
+              |            true                 |
+              |              |                  |
+              |              v                  |
+              |      +---------------+          |
+              |      |     bloco     |          |
+              |      +---------------+          |
+              |              |                  |
+              +--------------+                  |
+                                                |
+                             +------------------+
+                             |
+                             v
+                            (o)
+
+function comerpizza() {
+
+    while (temfatia()) {
+
+        comerfatia()
+    }
+}                 
+
