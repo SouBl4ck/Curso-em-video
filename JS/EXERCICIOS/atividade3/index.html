@@ -11,14 +11,14 @@
 <section>
 
 <div>
-    <p>Inicio</p>
-    <p>Fim</p>
-    <p>Passo</p>
-    <button>Contar</button>
+    <input id="inicio" placeholder="Inicio" type="number">
+    <input id="fim" placeholder="Fim" type="number">
+    <input id="passo" placeholder="Passo" type="number">
+    <button onclick="Contar()" >Contar</button>
 </div>
 
 <div>
-    <p>Preparando a contagem...</p>
+    <p id="res" >Preparando a contagem...</p>
 </div>
 
 </section>
@@ -27,7 +27,29 @@
 
 </footer>
 <script>
-    
+    var inicio = document.getElementById('inicio')
+    var fim = document.getElementById('fim')
+    var passo = document.getElementById('passo')
+    var res = document.getElementById('res')
+
+    function Contar(){
+        var ini =(Number(inicio.value))
+        var end =(Number(fim.value))
+        var pas =(Number(passo.value))
+
+        if (ini == '' || end == '' || pas == '') {
+            window.alert('Prencha os campos!')
+        } else{
+
+        res.innerHTML = `Contando: `
+
+        for( var c = ini ; c <= end ; c += pas ){
+            res.innerHTML += `${c} 👉`     
+        }
+        res.innerHTML += `🏁` 
+    }
+        
+    }
 </script>
 </body>
 </html>
