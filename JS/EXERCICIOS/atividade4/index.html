@@ -26,11 +26,26 @@
         var num = document.getElementById('num')
         var res = document.getElementById('res')
 
+    
+
         function Gerar(){
-          
+        if (num.value == '') {
+
+            window.alert('Preencha os campos!')
+
+        }else{
+            res.innerHTML = ``
+             var n = Number(num.value)
+        
+            for( var c = 1 ; c <= 10 ; c++ ){
+                var item = document.createElement('option')
+                var r = c * n
+                item.text = `${n} x ${c} = ${r}`
+                res.appendChild(item)
+            }
 
 
-        }
+        }}
 
     </script>
 </body>

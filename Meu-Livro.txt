@@ -1,0 +1,12 @@
+Hoje eu aprendi a criar uma tag e escrever dentro dela usando Javascript
+Aqui vai um exemplo
+
+var item = document.createElement('option')  -> cria uma tag HTML (ainda não aparece na tela)
+item.text = ''                               -> Escreve dentro de tag option
+
+res.appendChild(item)                        -> Coloca a tag criada dentro de algum lugar do HTML
+
+
+.text      → funciona no option
+.innerHTML → funciona em quase tudo (p, div...)
+
