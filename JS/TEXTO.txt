@@ -710,3 +710,4 @@ Aula 15: {Variaveis compostas}
              | [carro] | [carro] | [carro] |  <....... elemento
              +---------+---------+---------+
                   0         1         2
+
