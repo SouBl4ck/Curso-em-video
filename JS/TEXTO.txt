@@ -651,3 +651,62 @@ for(inicio ; teste ; incr){
 for( var c=1 ; c<=10 ; c++ ){
 
 }                 
+
+---------------------------------------------------------------------------------------------------
+
+Aula 15: {Variaveis compostas}
+
+• Variaveis simples só conseguem armazenar um valor por vez
+
+• Variaveis compostas devem ser capazes de armazenar varios valores em uma mesma estrutura
+
+
+        Variaveis simples
+
+            +--------------------------------+
+            |  a0 |  [ carro ]               |      vaga a0
+            |-----+                          |
+            |  a1 |                          |      vaga a1
+            |-----+                          |
+            |  a2 |  [ carro ]               |      vaga a2
+            |-----+                          |
+            |  a3 |                          |      vaga a3
+            |-----+                          |
+            |  a4 |                          |      vaga a4
+            |-----+                          |
+            |  a5 |  [ carro ]               |      vaga a5
+            +--------------------------------+
+
+        Variaveis compostas
+
+            +--------------------------------+
+            | (a)                            |
+            | +--------------+               |
+            | |  0 | [carro] |               |      vaga a
+            | |----+         |               |
+            | |  1 |         |               |
+            | |----+         |               |
+            | |  2 | [carro] |               |
+            | |----+         |               |
+            | |  3 |         |               |
+            | |----+         |               |
+            | |  4 |         |               |
+            | |----+         |               |
+            | |  5 | [carro] |               |
+            | +--------------+               |
+            +--------------------------------+
+
+    vaga a = [   ,    ,   ]     -> uma variavel composta suporta varios dados ou Indentificadores geralmente de 0 a quantia que voce quiser
+
+               vaga a = [ [carro] , [carro] , [carro] ]
+
+
+                          a  <........
+                                     :
+                                   array
+                                   vetor
+
+             +---------+---------+---------+
+             | [carro] | [carro] | [carro] |  <....... elemento
+             +---------+---------+---------+
+                  0         1         2
