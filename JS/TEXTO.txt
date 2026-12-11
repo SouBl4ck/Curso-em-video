@@ -75,7 +75,7 @@ Indentificadores para variaveis:
 
     • é possivel usar letras ou Numeros
 
-    • é possivel usar acentos e simbolos
+    • é possivel usar acentos e os simbolos $ e _ (outros simbolos dão erro)
 
     • não podem conter espaços
 
@@ -109,8 +109,8 @@ Tipos Primitivos de dados:
     • NaN
 
 • boolean
-    True
-    False
+    true
+    false
 
 • null
 • undefined
@@ -142,11 +142,11 @@ Formatando String:
 var s = 'Javascript'
 
     'Eu estou aprendendo s'    - não faz interpolação
-    'Eu estou aprendendo' + s  - usa Concatenação
+    'Eu estou aprendendo ' + s - usa Concatenação
     `Eu estou aprendendo ${s}` - usa template string (template string só funciona com crase)
 
 
-    s.lenght             - para quantos caracteres a string tem
+    s.length             - para quantos caracteres a string tem
     s.toUpperCase()      - tudo para 'MAIUSCULAS'
     s.toLowerCase()      - tudo para 'minusculas'
 
@@ -176,7 +176,7 @@ aritmeticos:
    5  + 2 -> 7
    5  - 2 -> 3
    5  * 2 -> 10
-   5  / 2 -> 2,5
+   5  / 2 -> 2.5
    5  % 2 -> 1
    5 ** 2 -> 25
 
@@ -203,20 +203,20 @@ Aula 8: {Operadores} - parte 2
 Operadores:
     • relacionais
         • Identidade
-        5 ==  5   -> True
-        5 == '5'  -> True
+        5 ==  5   -> true
+        5 == '5'  -> true
         5 ==='5'  -> false
-        5 === 5   -> True
+        5 === 5   -> true
 
     • logicos
     • ternario
 
 relacionais:
- 5 > 2  -> True
+ 5 > 2  -> true
  7 < 4  -> false
- 8 >= 8 -> True
+ 8 >= 8 -> true
  9 <= 7 -> false
- 5 == 5 -> True
+ 5 == 5 -> true
  4 != 4 -> false
 
 logicos:
@@ -226,7 +226,7 @@ logicos:
 
 Precedencia:
 
-|   () ** \   ...
+|   () ** /   ...
 |   >  <  >=  ...
 |   !
 |   &&
@@ -271,10 +271,10 @@ Acesso ao DOM por:
         getElementById()
 
     • por Nome 
-        getElementByName()
+        getElementsByName()
 
     • por Classe
-        getElementByClassName()
+        getElementsByClassName()
 
     • por Seletor
         querySelector()
@@ -431,7 +431,7 @@ Exemplos:
 │                                 │  
 │   (      )                      │ (     )
 │                                 │
-├──}else {                        ├──} else if{
+├──}else {                        ├──} else if(condição){
 │                                 │ 
 │   ├──if {                       │ (     )
 │   │   (   )                     │
@@ -696,7 +696,7 @@ Aula 15: {Variaveis compostas}
             | +--------------+               |
             +--------------------------------+
 
-    vaga a = [   ,    ,   ]     -> uma variavel composta suporta varios dados ou Indentificadores geralmente de 0 a quantia que voce quiser
+    vaga a = [   ,    ,   ]    -> uma variavel composta guarda varios valores, cada um em um indice que começa no 0
 
                vaga a = [ [carro] , [carro] , [carro] ]
 
@@ -731,7 +731,7 @@ num.push(7)   -> o java script adiciona o conteudo desejado na ultima posição
                        +-----+-----+-----+-----+-----+
                           0     1     2     3     4
 
-num.lenght   -> usa-se para ver o comprimento do vetor
+num.length   -> usa-se para ver o comprimento do vetor
 
 num.sort()   -> usa-se para colocar os elementos em ordem crescrente dentro do vetor
 
@@ -745,7 +745,7 @@ num.sort()   -> usa-se para colocar os elementos em ordem crescrente dentro do v
                          
         ou
 
-       for( let pos=0 ; pos < num.lenght ; pos++ ){
+       for( let pos=0 ; pos < num.length ; pos++ ){
         console.log(num[pos])
        }
 
@@ -784,7 +784,3 @@ indexOf()  ->  procura um VALOR dentro do array
 
    -1  =  "não achei"
           (não existe vaga -1, por isso ele usa esse número)
-
-
-
-
