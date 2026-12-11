@@ -701,7 +701,7 @@ Aula 15: {Variaveis compostas}
                vaga a = [ [carro] , [carro] , [carro] ]
 
 
-                          a  <........
+                          a  <.......
                                      :
                                    array
                                    vetor
@@ -709,5 +709,82 @@ Aula 15: {Variaveis compostas}
              +---------+---------+---------+
              | [carro] | [carro] | [carro] |  <....... elemento
              +---------+---------+---------+
-                  0         1         2
+                  0         1        2  ^
+                  ^                     :
+                  :                     :.......... conteúdo
+                  :                                 valor
+                índice
+                chave
+
+exemplo:
+
+let num = [5,8,4]
+
+num[3] = 6    -> o Javascript cria mais um numero no indice mesmo que não exista e coloca o numero desejado
+
+num.push(7)   -> o java script adiciona o conteudo desejado na ultima posição
+
+
+            num
+                       +-----+-----+-----+-----+-----+
+                       |  5  |  8  |  4  |  6  |  7  |
+                       +-----+-----+-----+-----+-----+
+                          0     1     2     3     4
+
+num.lenght   -> usa-se para ver o comprimento do vetor
+
+num.sort()   -> usa-se para colocar os elementos em ordem crescrente dentro do vetor
+
+
+                                             
+       console.log(num | [0] | )  <....... pos
+       console.log(num | [1] | )
+       console.log(num | [2] | )
+       console.log(num | [3] | )
+       console.log(num | [4] | )
+                         
+        ou
+
+       for( let pos=0 ; pos < num.lenght ; pos++ ){
+        console.log(num[pos])
+       }
+
+     num
+   +-----+-----+-----+-----+-----+
+   |  4  |  5  |  6  |  7  |  8  |
+   +-----+-----+-----+-----+-----+
+      0     1     2     3     4
+
+
+novo tipo de for():   (só funciona para arrays e objetos)
+
+for ( let pos in num ){
+    console.log(num[pos])
+}
+
+para buscar um indice dentro do vetor usa-se (você coloca o valor para saber onde ele esta alocado no indice)
+
+indexOf()  ->  procura um VALOR dentro do array
+               e devolve a POSIÇÃO (índice) onde ele está
+
+     num
+   +-----+-----+-----+-----+-----+
+   |  4  |  5  |  6  |  7  |  8  |   <- valores (o que procura)
+   +-----+-----+-----+-----+-----+
+      0     1     2     3     4      <- índices (o que devolve)
+
+
+   num.indexOf(7)  ->  +----+
+                       |  3 |   o 7 está na vaga 3
+                       +----+
+
+   num.indexOf(3)  ->  +----+
+                       | -1 |   não existe nenhum 3 dentro do array
+                       +----+
+
+   -1  =  "não achei"
+          (não existe vaga -1, por isso ele usa esse número)
+
+
+
 
