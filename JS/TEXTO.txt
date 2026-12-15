@@ -784,3 +784,59 @@ indexOf()  ->  procura um VALOR dentro do array
 
    -1  =  "não achei"
           (não existe vaga -1, por isso ele usa esse número)
+
+---------------------------------------------------------------------------------------------------
+
+Aula 16: {Funçoes}
+
+                         +-------------+
+                         |   Funções   |
+                         +-------------+
+
+    chamada
+       ^
+       :         +----------+        parâmetro
+       :         | [ R$ ]   | ......>
+     ( mãe )     |  ------> |      ( filho )
+                 +----------+
+                 +----------+            |
+     retorno <...| [ leite ]|            |
+                 |  <------ |            |
+                 +----------+            |
+                      ^                  |
+                      |                  |
+                      |                  |
+                      |                  v
+                    +----------------------+
+                    |   [ ]  [ ]  [ ]      |
+                    |       MERCADO        |   ......> ação
+                    +----------------------+
+
+• São ações executadas assim que são chamadas ou em decorrencia de algum evento
+
+• Uma função pode receber parametros e retornar um resultado
+
+         Parametro <+
+                    |
+    function ação(param){
+        (       )   ^
+    }               |
+                    |
+    ação(5) --------+
+      |
+      +> Chamada
+
+
+Função de ver par ou impar:
+
+   function parimp(n) {   <.................+
+       if (n%2==0) {                        :
+           return 'par'                     :
+       } else {                             :
+           return 'impar'  .....+           :
+       }                        :           :
+   }                            :           :
+                                v           :
+   let res = parimp(11)  ...................+
+        ^                       :
+        :.......................:
